@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "languages": [
+    {
+      "code": "fr",
+      "name": "French",
+      "native": "Français",
+      "file": "fr.json",
+      "size": 11133,
+      "sha256": "66251b05b82ed72004a2e1dd74ab1f6ae22a0f253bbbc0dd2535bb3c5c8fe5ee",
+      "version": 1,
+      "rtl": false
+    },
+    {
+      "code": "ja",
+      "name": "Japanese",
+      "native": "日本語",
+      "file": "ja.json",
+      "size": 12778,
+      "sha256": "24e2c863a87d357b4a0cf8f2c6f2966f8e2753a7a1f029432661aa6d44ec1435",
+      "version": 1,
+      "rtl": false
+    },
+    {
+      "code": "pl",
+      "name": "Polish",
+      "native": "Polski",
+      "file": "pl.json",
+      "size": 10628,
+      "sha256": "fb4255b685124191cd8fd343c2006f3be6727ee260c3ebe4902446996a812f8c",
+      "version": 1,
+      "rtl": false
+    }
+  ]
+}
